@@ -44,11 +44,4 @@
 .row{
   display: flex;
 
-  /* flex-wrap: wrap; */
-}
-.row div{
-  /* border:5px solid #282c34; */
-
-  /* margin: 4px; */
-  
 }

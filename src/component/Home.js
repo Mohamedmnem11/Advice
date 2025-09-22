@@ -66,9 +66,7 @@ function Home() {
           <button className="btn btn-primary me-2" onClick={fetchAdvice}>
             Give me other advice
           </button>
-          <button className="btn btn-secondary" onClick={translateAdvice}>
-            Translate to Arabic
-          </button>
+        
         </div>
       </div>
     </>
